@@ -1,4 +1,4 @@
-# Olá, eu sou Pedro Oliveira 👋
+# Olá, eu sou Pedro de Oliveira 👋
 
 Founder & CEO da Savory.IA
 
